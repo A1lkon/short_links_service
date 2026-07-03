@@ -73,6 +73,14 @@ return [
             'replace_placeholders' => true,
         ],
 
+        'short_links' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/short-links.log'),
+            'level' => env('SHORT_LINKS_LOG_LEVEL', 'info'),
+            'days' => env('SHORT_LINKS_LOG_DAYS', 14),
+            'replace_placeholders' => true,
+        ],
+
         'slack' => [
             'driver' => 'slack',
             'url' => env('LOG_SLACK_WEBHOOK_URL'),
