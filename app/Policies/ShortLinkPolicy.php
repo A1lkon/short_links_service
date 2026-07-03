@@ -21,7 +21,7 @@ class ShortLinkPolicy
      */
     public function view(User $user, ShortLink $shortLink): bool
     {
-        return true;
+        return $user->id === $shortLink->user_id;
     }
 
     /**
@@ -45,7 +45,7 @@ class ShortLinkPolicy
      */
     public function delete(User $user, ShortLink $shortLink): bool
     {
-        return false;
+        return $user->id === $shortLink->user_id;
     }
 
     /**

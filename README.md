@@ -15,6 +15,16 @@
 - личный кабинет на Filament v3;
 - просмотр MySQL через Adminer.
 
+Adminer доступен локально по адресу:
+
+http://localhost:8081
+
+Данные для входа:
+- Server: mysql
+- Username: sail
+- Password: password
+- Database: test_assignment
+
 ## Стек
 
 - PHP 8.3
@@ -29,7 +39,7 @@
 
 ```bash
 git clone https://github.com/A1lkon/short_links_service
-cd test-assignment
+cd short_links_service
 cp .env.example .env
 composer install
 docker compose up -d --build
