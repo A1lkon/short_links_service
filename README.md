@@ -28,7 +28,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/USERNAME/test-assignment.git
+git clone https://github.com/A1lkon/short_links_service
 cd test-assignment
 cp .env.example .env
 composer install
